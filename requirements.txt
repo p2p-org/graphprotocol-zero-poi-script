@@ -1,4 +1,4 @@
-base58==2.1.1
+base58==2.2.0
 docker==5.0.3
 psycopg2==2.9.3
 requests==2.26.0
